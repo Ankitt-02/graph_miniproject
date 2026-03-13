@@ -81,3 +81,4 @@ Your CSV file must contain at least these two columns:
 4. Click **Run Algorithm** to see the result.
 5. View the traversal order and highlighted graph visualization.
 6. Inspect graph metrics in the right panel.
+# graph_miniproject
